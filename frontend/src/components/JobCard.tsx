@@ -1,8 +1,7 @@
-import React from 'react'
+import { useState } from 'react'
 import Tags from './Tags'
 import type { Job } from '../types/job'
 import { Bookmark } from 'lucide-react'
-import { useState } from 'react'
 
 
 

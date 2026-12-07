@@ -3,7 +3,6 @@ import Jobs from "./data/jobs.json"
 import './App.css'
 import JobList from './components/JobList'
 import Searchbar from './components/Searchbar'
-import Header from './components/Header'
 import CitiesFilter from './components/CitiesFilter'
 
 function App() {

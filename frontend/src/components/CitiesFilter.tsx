@@ -1,18 +1,9 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import type { CityFilterProps } from '../types/city';
-import { ChevronDown, ChevronUp, MapPin } from 'lucide-react';
+import { ChevronDown, ChevronUp } from 'lucide-react';
 
 function CitiesFilter({Cities,CityFilter,SetCityFilter}: CityFilterProps) {
      const [isOpen, setIsOpen] = useState(false);
-   const handleCityChange = (city: string) => {
-    if (CityFilter.includes(city)) {
-      SetCityFilter(
-        CityFilter.filter((c) => c !== city)
-      );
-    } else {
-      SetCityFilter([...CityFilter, city]);
-    }
-  };
     return (
   <div className="relative shirnk-0">
 <button onClick={() => setIsOpen(!isOpen)} className='flex items-center gap-2 bg-white hover:bg-gray-50 border border-gray-200 text-gray-800 text-sm font-medium px-4 py-2.5 rounded-xl shadow-sm transition-colors cursor-pointer'>
